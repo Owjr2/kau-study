@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1D36">
+  <title>منصة المراجعة الجامعية</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="adhkar.js"></script>
+  <script defer src="bilingual.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="questions.js"></script>
+  <script defer src="course-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="القائمة الرئيسية">
+      <div class="brand">
+        <div class="brand-mark">UEP</div>
+        <div><strong>منصة المراجعة الجامعية</strong><small>University Exam Prep</small></div>
+      </div>
+      <nav id="mainNav" class="main-nav"></nav>
+      <div class="sidebar-footer">
+        <div class="language-switch" role="group" aria-label="Language / اللغة">
+          <button id="langAr" type="button" lang="ar">العربية</button>
+          <button id="langEn" type="button" lang="en">English</button>
+        </div>
+        <label for="fontSize">English / Arabic text size</label>
+        <input id="fontSize" type="range" min="15" max="21" value="17">
+        <button id="exportBtn" class="text-button" type="button">Export progress / تصدير التقدم</button>
+        <button id="importBtn" class="text-button" type="button">Import progress / استيراد التقدم</button>
+        <input id="importFile" type="file" accept="application/json" hidden>
+        <button id="resetBtn" class="text-button danger" type="button">Reset this course / إعادة ضبط المادة</button>
+        <small class="disclaimer">Independent student project; not an official KAU platform.</small>
+      </div>
+    </aside>
+    <main id="main" class="main-content" tabindex="-1">
+      <header class="topbar">
+        <button id="menuBtn" class="menu-button" type="button" aria-label="فتح القائمة">☰</button>
+        <div id="storageNote" class="storage-note" role="status"></div>
+      </header>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
